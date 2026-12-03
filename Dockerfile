@@ -24,11 +24,11 @@ FROM rhysd/actionlint:1.7.12 AS actionlint
 FROM scalameta/scalafmt:v3.11.5 AS scalafmt
 FROM zricethezav/gitleaks:v8.30.1 AS gitleaks
 FROM yoheimuta/protolint:0.59.1 AS protolint
-FROM ghcr.io/clj-kondo/clj-kondo:2026.10.26-alpine AS clj-kondo
+FROM ghcr.io/clj-kondo/clj-kondo:2026.12.01-alpine AS clj-kondo
 FROM dart:3.14.1-sdk AS dart
 FROM mcr.microsoft.com/dotnet/sdk:10.0.401-alpine3.23 AS dotnet-sdk
 FROM composer/composer:2.11.3 AS php-composer
-FROM ghcr.io/aquasecurity/trivy:0.76.2 AS trivy
+FROM ghcr.io/aquasecurity/trivy:0.77.0 AS trivy
 FROM ghcr.io/yannh/kubeconform:v0.8.0 AS kubeconform
 
 FROM python:3.15.2-alpine3.23 AS python-base
