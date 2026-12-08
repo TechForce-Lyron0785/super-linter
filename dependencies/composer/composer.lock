@@ -1955,11 +1955,11 @@
         },
         {
             "name": "phpstan/phpstan",
-            "version": "2.3.7",
+            "version": "2.4.0",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/90c91c2498849ab8cc4e873864bbf1cb2bf6ea12",
-                "reference": "90c91c2498849ab8cc4e873864bbf1cb2bf6ea12",
+                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/ea68c21b4f16a6969196a8c663dcf58e7bae5504",
+                "reference": "ea68c21b4f16a6969196a8c663dcf58e7bae5504",
                 "shasum": ""
             },
             "require": {
@@ -2015,7 +2015,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-19T10:31:11+00:00"
+            "time": "2026-12-04T09:27:29+00:00"
         },
         {
             "name": "psalm/plugin-laravel",
@@ -2172,16 +2172,16 @@
         },
         {
             "name": "psalm/plugin-phpunit",
-            "version": "1.3.8",
+            "version": "1.3.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psalm/psalm-plugin-phpunit.git",
-                "reference": "668483d92912567a4cffc897504e8a167eb77555"
+                "reference": "102288ffd0681136433588828d9da3c9a6d45e3f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psalm/psalm-plugin-phpunit/zipball/668483d92912567a4cffc897504e8a167eb77555",
-                "reference": "668483d92912567a4cffc897504e8a167eb77555",
+                "url": "https://api.github.com/repos/psalm/psalm-plugin-phpunit/zipball/102288ffd0681136433588828d9da3c9a6d45e3f",
+                "reference": "102288ffd0681136433588828d9da3c9a6d45e3f",
                 "shasum": ""
             },
             "require": {
@@ -2229,7 +2229,7 @@
                 "issues": "https://github.com/psalm/psalm-plugin-phpunit/issues",
                 "source": "https://github.com/psalm/psalm-plugin-phpunit"
             },
-            "time": "2026-12-04T16:04:04+00:00"
+            "time": "2026-12-07T17:32:04+00:00"
         },
         {
             "name": "psalm/plugin-symfony",
@@ -3840,16 +3840,16 @@
         },
         {
             "name": "vimeo/psalm",
-            "version": "7.25.1",
+            "version": "7.28.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/vimeo/psalm.git",
-                "reference": "fa29291253217c2c946e56b5dc0db682a51ab2a0"
+                "reference": "05dedb9718df8f48111ebe7b53d69451b3bb63b7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/vimeo/psalm/zipball/fa29291253217c2c946e56b5dc0db682a51ab2a0",
-                "reference": "fa29291253217c2c946e56b5dc0db682a51ab2a0",
+                "url": "https://api.github.com/repos/vimeo/psalm/zipball/05dedb9718df8f48111ebe7b53d69451b3bb63b7",
+                "reference": "05dedb9718df8f48111ebe7b53d69451b3bb63b7",
                 "shasum": ""
             },
             "require": {
@@ -3859,7 +3859,7 @@
                 "amphp/process": "^2.1",
                 "amphp/sync": "^2.3",
                 "composer-runtime-api": "^2",
-                "composer/semver": "^1.4 || ^2.0 || ^3.0",
+                "composer/semver": "^3.0",
                 "composer/xdebug-handler": "^2.0 || ^3.0",
                 "danog/advanced-json-rpc": "^3.1",
                 "danog/ipc": "^1.3",
@@ -3883,7 +3883,7 @@
                 "psalm/psalm-plugin-api": "0.5.5",
                 "sebastian/diff": "^4.0 || ^5.0 || ^6.0 || ^7.0 || ^8.0 || ^9.0",
                 "spatie/array-to-xml": "^2.17.0 || ^3.0",
-                "symfony/console": "^6.0 || ^7.0 || ^8.0",
+                "symfony/console": "^6.4 || ^7.0 || ^8.0",
                 "symfony/filesystem": "~6.3.12 || ~6.4.3 || ^7.0.3 || ^8.0",
                 "symfony/polyfill-php84": "^1.31.0",
                 "symfony/polyfill-php85": "^1.43",
@@ -3895,18 +3895,18 @@
             },
             "require-dev": {
                 "bamarni/composer-bin-plugin": "^1.4",
-                "brianium/paratest": "^7.3",
+                "brianium/paratest": "^7.4",
                 "danog/class-finder": "^0.4.8",
-                "dg/bypass-finals": "^1.5",
+                "dg/bypass-finals": "^1.8",
                 "ext-curl": "*",
                 "mockery/mockery": "^1.5",
                 "nunomaduro/mock-final-classes": "^1.1",
                 "php-parallel-lint/php-parallel-lint": "^1.2",
-                "phpstan/phpdoc-parser": "^1.6",
-                "phpunit/phpunit": "^10.5 || ^11.5 || ^12.5 || ^13.0",
+                "phpstan/phpdoc-parser": "^1.7",
+                "phpunit/phpunit": "^11.5 || ^12.5 || >=13.0 <13.5",
                 "slevomat/coding-standard": "^8.4",
-                "squizlabs/php_codesniffer": "^3.6",
-                "symfony/process": "^6.0 || ^7.0 || ^8.0"
+                "squizlabs/php_codesniffer": "^3.7.1",
+                "symfony/process": "^6.4.3 || ^7.0.3 || ^8.0"
             },
             "suggest": {
                 "ext-curl": "In order to send data to shepherd",
@@ -3972,7 +3972,7 @@
                 "issues": "https://github.com/vimeo/psalm/issues",
                 "source": "https://github.com/vimeo/psalm"
             },
-            "time": "2026-12-03T18:47:36+00:00"
+            "time": "2026-12-05T00:25:04+00:00"
         },
         {
             "name": "webmozart/assert",
