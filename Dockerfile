@@ -10,10 +10,10 @@
 FROM alpine/terragrunt:1.17.1 AS terragrunt
 FROM dotenvlinter/dotenv-linter:4.0.0 AS dotenv-linter
 FROM ghcr.io/terraform-linters/tflint:v0.66.0 AS tflint
-FROM alpine/helm:4.3.2 AS helm
+FROM alpine/helm:4.3.3 AS helm
 FROM golang:1.27-alpine AS golang
-FROM golangci/golangci-lint:v2.15.0 AS golangci-lint
-FROM goreleaser/goreleaser:v2.20.5 AS goreleaser
+FROM golangci/golangci-lint:v2.16.0 AS golangci-lint
+FROM goreleaser/goreleaser:v2.20.6 AS goreleaser
 FROM hadolint/hadolint:v2.16.1-alpine AS dockerfile-lint
 FROM registry.k8s.io/kustomize/kustomize:v5.8.3 AS kustomize
 FROM hashicorp/terraform:1.17.3 AS terraform
@@ -27,7 +27,7 @@ FROM yoheimuta/protolint:0.59.1 AS protolint
 FROM ghcr.io/clj-kondo/clj-kondo:2026.12.07-alpine AS clj-kondo
 FROM dart:3.14.2-sdk AS dart
 FROM mcr.microsoft.com/dotnet/sdk:10.0.401-alpine3.23 AS dotnet-sdk
-FROM composer/composer:2.11.3 AS php-composer
+FROM composer/composer:2.11.4 AS php-composer
 FROM ghcr.io/aquasecurity/trivy:0.77.0 AS trivy
 FROM ghcr.io/yannh/kubeconform:v0.8.0 AS kubeconform
 
