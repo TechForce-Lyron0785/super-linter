@@ -22,7 +22,7 @@ GEM
     drb (2.2.3)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    json (3.2.0)
+    json (3.3.2)
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
     logger (1.7.0)
@@ -33,8 +33,8 @@ GEM
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    prism (2.1.0)
-    prism (2.1.0-x86_64-linux-musl)
+    prism (2.3.0)
+    prism (2.3.0-x86_64-linux-musl)
     racc (1.8.1)
     rack (3.2.8)
     rainbow (3.1.1)
@@ -85,7 +85,7 @@ GEM
     rubocop-rspec (3.11.0)
       lint_roller (~> 1.1)
       rubocop (~> 1.92)
-    rubocop-rspec_rails (2.33.0)
+    rubocop-rspec_rails (2.34.0)
       lint_roller (~> 1.1)
       rubocop (~> 1.89)
       rubocop-rspec (~> 3.5)
@@ -112,7 +112,7 @@ DEPENDENCIES
   rubocop-rails (~> 2.38)
   rubocop-rake (~> 0.7.1)
   rubocop-rspec (~> 3.11.0)
-  rubocop-rspec_rails (~> 2.33)
+  rubocop-rspec_rails (~> 2.34)
 
 BUNDLED WITH
   2.6.8
